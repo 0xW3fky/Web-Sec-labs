@@ -10,7 +10,9 @@ different feature
 
  Feature  Vulnerability 
 | Change Email | CSRF token present, but validated without binding to the session (any previously issued token is accepted) |
+
 | Transfer Money | SameSite=Lax bypass via a GET-based state-changing endpoint, chained with an open redirect gadget |
+
 | Change Password | JSON-based CSRF via Content-Type confusion (`text/plain` accepted, no Content-Type validation) |
 
 ## Quick Start (Docker)
