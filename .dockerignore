@@ -1,0 +1,4 @@
+db/store.sqlite
+.git
+.gitignore
+README.md
