@@ -1,0 +1,114 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: #0f0f1a;
+    color: #e0e0e0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    max-width: 600px;
+    width: 100%;
+    padding: 40px;
+}
+
+h1 {
+    font-size: 2.2rem;
+    margin-bottom: 8px;
+    color: #fff;
+}
+
+.subtitle {
+    color: #999;
+    margin-bottom: 30px;
+}
+
+.levels {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.level-btn {
+    display: block;
+    padding: 18px;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: #fff;
+    transition: transform 0.2s;
+}
+
+.level-btn:hover { transform: translateY(-3px); }
+
+.level-1 { background: linear-gradient(135deg, #2ecc71, #27ae60); }
+.level-2 { background: linear-gradient(135deg, #f39c12, #e67e22); }
+.level-3 { background: linear-gradient(135deg, #e74c3c, #c0392b); }
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: #999;
+    text-decoration: none;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+textarea {
+    min-height: 100px;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #333;
+    background: #1a1a2e;
+    color: #fff;
+    font-family: inherit;
+    resize: vertical;
+}
+
+button {
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background: #4a4ae0;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover { background: #3737c9; }
+
+.comments h3 {
+    margin-bottom: 12px;
+    color: #999;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+}
+
+.comment {
+    background: #1a1a2e;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 8px;
+    border-right: 3px solid #4a4ae0;
+}
+
+.last-comment {
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #333;
+    background: #1a1a2e;
+    color: #fff;
+    font-family: inherit;
+}
