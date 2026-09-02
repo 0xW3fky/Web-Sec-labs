@@ -12,7 +12,7 @@ Level 3 - DOM XSS, incomplete blacklist Search feature takes ?q= and renders it 
 
 Stack
 
-PHP 8.2 + Apache, vanilla JS for level 3, Docker.
+PHP 8.2 + Apache, JS, HTML, Docker.
 
 Run it
 bash
