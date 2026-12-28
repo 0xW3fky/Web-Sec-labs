@@ -1,0 +1,28 @@
+version: '3.8'
+
+services:
+  app:
+    build: .
+    ports:
+      - "8080:80"
+    depends_on:
+      - db
+
+  db:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: vaultnotes
+    volumes:
+      - ./db.sql:/docker-entrypoint-initdb.d/db.sql
+    ports:
+      - "3306:3306"
+
+  attacker:
+    image: php:8.2-cli
+    working_dir: /attacker
+    volumes:
+      - ./attacker:/attacker
+    ports:
+      - "9000:9000"
+    command: php -S 0.0.0.0:9000
