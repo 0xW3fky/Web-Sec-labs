@@ -1,0 +1,40 @@
+version: '3.8'
+
+services:
+web:
+    build: .
+    container_name: banksync_web
+    ports:
+      - "8080:80"
+    environment:
+      DB_HOST: db
+      DB_NAME: banksync
+      DB_USER: root
+      DB_PASS: rootpass
+    depends_on:
+      - db
+    volumes:
+      - .:/var/www/html
+    networks:
+      - banksync_net
+
+db:
+    image: mysql:8.0
+    container_name: banksync_db
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpass
+      MYSQL_DATABASE: banksync
+    ports:
+      - "3307:3306"
+    volumes:
+      - db_data:/var/lib/mysql
+      - ./docker/init.sql:/docker-entrypoint-initdb.d/init.sql
+    networks:
+      - banksync_net
+
+volumes:
+  db_data:
+
+networks:
+  banksync_net:
